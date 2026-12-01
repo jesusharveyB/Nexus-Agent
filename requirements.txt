@@ -1,1 +1,10 @@
-[STRIPPED 70 bytes]
+fastapi
+uvicorn
+langchain
+langchain-community
+chromadb
+pypdf
+python-dotenv
+openai
+ollama
+pytest
