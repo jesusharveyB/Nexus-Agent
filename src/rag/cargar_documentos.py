@@ -29,10 +29,10 @@ def dividir_documentos(documentos):
     chunks = splitter.split_documents(documentos)
     print(f"Total de pedazos: {len(chunks)}")
     return chunks
-
-print("=== Nexus-Agent - Cargador ===")
-docs = cargar_pdfs()
-if docs:
+if __name__ == "__main__":
+ print("=== Nexus-Agent - Cargador ===")
+ docs = cargar_pdfs()
+ if docs:
         chunks = dividir_documentos(docs)
         print("Primer pedazo:")
         print(chunks[0].page_content[:500])

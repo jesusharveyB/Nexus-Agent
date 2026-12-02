@@ -8,3 +8,5 @@ python-dotenv
 openai
 ollama
 pytest
+sentence-transformers
+
